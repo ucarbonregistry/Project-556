@@ -28,6 +28,10 @@ GHG emission reductions
 To be estimated during verification
 [An ex-ante estimate is 3,843 CoUs per year]
 
+Latitude : 22°36'57.5"N
+
+Longitude : 70°27'41.6"E
+
 The proposed project titled under UCR is “1.95 MW Small Scale Solar Power Project by M/s Excel
 Ceramic Pvt. Ltd.”, which is a grid connected solar power project located in the district Jamnagar, in
 the state of Gujarat, in India. The purpose of this power is for captive consumption. The promoter of the
